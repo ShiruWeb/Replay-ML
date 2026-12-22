@@ -4,6 +4,15 @@ Windows inference for osu!standard using a three-layer GRU and a cursor trajecto
 The release includes the trained model at `work/gru-large-impact.pt`.
 The planner and the checkpoint are intended to be used together.
 
+> [!WARNING]
+> **Please do not use Replay-ML on Bancho or any other server that prohibits gameplay automation.**
+>
+> Replay-ML controls the cursor and presses keys for you in osu!lazer. This violates the
+> [official osu! rules](https://osu.ppy.sh/wiki/en/Rules). Depending on the server,
+> you could face **account restriction**.
+>
+> Please keep your sessions offline or use a server that explicitly allows automation.
+
 ## Setup
 
 Use Python 3.11 on Windows. Run these commands in PowerShell from the repository root.
