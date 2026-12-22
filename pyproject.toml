@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "osu-replay-ml"
+version = "0.1.0"
+description = "Replay-based GRU inference for osu!standard on Windows"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "torch>=2.1,<3"]
+
+[project.optional-dependencies]
+export = ["onnx>=1.15,<2", "onnxruntime>=1.17,<2", "onnxscript>=0.1,<1"]
+test = ["pytest>=7,<10"]
+
+[tool.setuptools.packages.find]
+where = ["osu_replay_ml"]
+include = ["osu_replay_ml*"]
+
+[tool.pytest.ini_options]
+testpaths = ["osu_replay_ml/tests"]
+pythonpath = ["osu_replay_ml"]
